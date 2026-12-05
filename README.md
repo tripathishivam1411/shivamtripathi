@@ -38,3 +38,4 @@ Personal developer portfolio built with **React**, **Vite**, and **Framer Motion
 └── vite.config.js"# shivamtripathi" 
 "# shivamtripathi" 
 "# shivamtripathi" 
+"# shivamtripathi" 
